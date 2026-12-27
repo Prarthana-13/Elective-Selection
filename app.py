@@ -9,7 +9,7 @@ from datetime import date, timedelta
 import streamlit as st
 from streamlit.errors import StreamlitSecretNotFoundError
 
-import db
+import api_client as db  # all data goes through the REST API
 
 st.set_page_config(
     page_title="Elective Selection",

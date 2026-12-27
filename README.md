@@ -25,3 +25,10 @@ Claude generated the first version of the app. GitHub Copilot was used to improv
 
 ## Screenshots
 See the screenshots folder.
+## REST API
+Start the API first, in its own terminal:
+    uvicorn api:app --reload
+Then start the app in a second terminal:
+    streamlit run app.py
+API documentation: http://127.0.0.1:8000/docs
+Tests: python -m pytest test_api.py
